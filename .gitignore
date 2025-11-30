@@ -1,0 +1,56 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.env.*
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+
+# Logs and runtime
+logs/
+*.log
+*.pid
+tmp/
+*.seed
+*.pid.lock
+
+# Docker
+docker-compose.override.yml
+.env.docker
+docker-compose*.yml.orig
+# Ignore local bind mounts or runtime data directories
+data/
+volume/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+# Misc
+*.swp
+*.swo
+*.lock
